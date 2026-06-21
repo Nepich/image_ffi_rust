@@ -1,1 +1,0 @@
-{"rustc":16696009966390864400,"features":"[\"const-generics\", \"default\", \"std\"]","declared_features":"[\"const-generics\", \"default\", \"nightly\", \"std\"]","target":13480744403352105069,"profile":9102090753619238930,"path":13148571421514536201,"deps":[],"local":[{"Precalculated":"0.3.9"}],"rustflags":[],"config":8247474407144887393,"compile_kind":0}

@@ -1,1 +1,0 @@
-window.SIDEBAR_ITEMS = {"fn":["blur","process_image"],"struct":["BlurParams"]};

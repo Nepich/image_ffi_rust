@@ -1,1 +1,0 @@
-window.SIDEBAR_ITEMS = {"fn":["main"],"mod":["error","plugin_loader"],"struct":["Args"]};
