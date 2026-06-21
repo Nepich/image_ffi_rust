@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"fn":["load_and_run_plugin"]};

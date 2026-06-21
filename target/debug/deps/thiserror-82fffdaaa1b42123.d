@@ -1,0 +1,14 @@
+/home/nepich/Projs/Learning/Rust/image_ffi_project/target/debug/deps/thiserror-82fffdaaa1b42123.d: /home/nepich/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/lib.rs /home/nepich/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/aserror.rs /home/nepich/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/display.rs /home/nepich/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/var.rs /home/nepich/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/private.rs /home/nepich/Projs/Learning/Rust/image_ffi_project/target/debug/build/thiserror-4edeecf0dd90c32f/out/private.rs
+
+/home/nepich/Projs/Learning/Rust/image_ffi_project/target/debug/deps/libthiserror-82fffdaaa1b42123.rlib: /home/nepich/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/lib.rs /home/nepich/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/aserror.rs /home/nepich/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/display.rs /home/nepich/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/var.rs /home/nepich/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/private.rs /home/nepich/Projs/Learning/Rust/image_ffi_project/target/debug/build/thiserror-4edeecf0dd90c32f/out/private.rs
+
+/home/nepich/Projs/Learning/Rust/image_ffi_project/target/debug/deps/libthiserror-82fffdaaa1b42123.rmeta: /home/nepich/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/lib.rs /home/nepich/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/aserror.rs /home/nepich/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/display.rs /home/nepich/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/var.rs /home/nepich/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/private.rs /home/nepich/Projs/Learning/Rust/image_ffi_project/target/debug/build/thiserror-4edeecf0dd90c32f/out/private.rs
+
+/home/nepich/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/lib.rs:
+/home/nepich/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/aserror.rs:
+/home/nepich/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/display.rs:
+/home/nepich/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/var.rs:
+/home/nepich/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/private.rs:
+/home/nepich/Projs/Learning/Rust/image_ffi_project/target/debug/build/thiserror-4edeecf0dd90c32f/out/private.rs:
+
+# env-dep:OUT_DIR=/home/nepich/Projs/Learning/Rust/image_ffi_project/target/debug/build/thiserror-4edeecf0dd90c32f/out

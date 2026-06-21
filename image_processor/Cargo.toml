@@ -1,0 +1,11 @@
+[package]
+name = "image_processor"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+image = "0.25.10"
+thiserror = "2.0.18"
+plugin_interface = { path = "../plugin_interface" }
+clap = { version = "4.6.1", features = ["derive"] }
+libloading = "0.9" 
